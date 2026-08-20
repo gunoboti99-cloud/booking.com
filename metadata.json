@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dubai Guest House",
+  "description": "সাভার বাসস্ট্যান্ডে মোড়ে মনোরম ও কোলাহলমুক্ত পরিবেশে অবস্থিত 'Dubai Guest House' - আধুনিক কক্ষ বুকিং ও নিরাপদ আবাসন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
